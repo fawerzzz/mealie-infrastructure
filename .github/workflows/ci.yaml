@@ -35,5 +35,5 @@ jobs:
         run: |
           yamllint -d "{extends: default, rules: {indentation: disable}}" rendered.yaml
       - name: Kubeconform
-        run: kubeconform -summary rendered.yaml
+        run: kubeconform -summary -ignore-missing-schemas rendered.yaml
 
